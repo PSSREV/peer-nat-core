@@ -1,12 +1,12 @@
 [package]
 name = "peer-nat-core"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.88"
 license = "MIT"
 repository = "https://github.com/fakeshadow/peer-nat-core"
 authors = ["fakeshadow <everestshadow@gmail.com>"]
-description = "Dependency-free, protocol-agnostic NAT/endpoint normalization and anti-reflection helpers."
+description = "Dependency-free, protocol-agnostic NAT/endpoint normalization, prediction, CGNAT, and anti-reflection helpers."
 
 [dependencies]
 
